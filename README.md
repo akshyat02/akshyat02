@@ -1,50 +1,120 @@
-<h1 align="center">Hi 👋, I'm Akshyat Patra</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=akshyat02&label=Profile%20views&color=0e75b6&style=flat" alt="akshyat02" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=akshyatpatra" alt="akshyatpatra" /></a> </p>
-
-<p align="left"> <a href="https://twitter.com/akshyat02" target="blank"><img src="https://img.shields.io/twitter/follow/akshyat02?logo=twitter&style=for-the-badge" alt="akshyat02" /></a> </p>
-
-- 🔭 I’m currently working on **nothing.**
-
-- 🌱 I’m currently learning **MERN**
-
-- 🤝 I’m looking for help with **Web Dev**
-
-- 👨‍💻 All of my projects are available at [https://github.com/akshyat02](https://github.com/akshyat02)
-
-- 📝 I regularly write articles on [my mind](my mind)
-
-- 💬 Ask me about **something I know.**
-
-- 📫 How to reach me **akshyatpatra@gmail.com**
-
-- 📄 Know about my experiences [( unfortunately no experience till now )](( unfortunately no experience till now ))
-
-- ⚡ Fun fact **I love music. I always am humming or singing a tune to myself, even if I don't realize it.**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/akshyat02" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="akshyat02" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/akshyat02" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="akshyat02" height="30" width="40" /></a>
-<a href="https://instagram.com/akshyat02" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="akshyat02" height="30" width="40" /></a>
+<!-- Header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Akshyat%20Patra&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=There%20is%20no%20Ctrl-Z%20in%20life.&descAlignY=58&descSize=18" alt="header" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://akshyat.vercel.app">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=600&lines=Full-stack+developer+from+India+%F0%9F%87%AE%F0%9F%87%B3;Java+%C2%B7+Spring+Boot+%C2%B7+Python+%C2%B7+React;Building+things+that+ship+%F0%9F%9A%80;Always+humming+a+tune+%F0%9F%8E%B5" alt="typing intro" />
+  </a>
+</p>
 
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/akshyat02"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="akshyat02" /></a></p><br><br>
+<p align="center">
+  <a href="https://akshyat.vercel.app"><img src="https://img.shields.io/badge/Portfolio-akshyat.vercel.app-0e75b6?style=for-the-badge&logo=vercel&logoColor=white" alt="portfolio" /></a>
+  <a href="https://linkedin.com/in/akshyat02"><img src="https://img.shields.io/badge/LinkedIn-akshyat02-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" /></a>
+  <a href="https://twitter.com/akshyat02"><img src="https://img.shields.io/badge/X-@akshyat02-000000?style=for-the-badge&logo=x&logoColor=white" alt="x" /></a>
+  <a href="https://instagram.com/akshyat02"><img src="https://img.shields.io/badge/Instagram-akshyat02-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="instagram" /></a>
+</p>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=akshyat02&show_icons=true&locale=en&layout=compact" alt="akshyat02" /></p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=akshyat02&label=Profile%20views&color=36bcf7&style=flat-square" alt="profile views" />
+  <!--STATS:START-->
+<img src="https://img.shields.io/badge/Stars%20earned-8-f5c518?style=flat-square&logo=github&logoColor=white" alt="Stars%20earned" />
+  <img src="https://img.shields.io/badge/Forks-2-8957e5?style=flat-square&logo=git&logoColor=white" alt="Forks" />
+  <img src="https://img.shields.io/badge/Public%20repos-17-2ea043?style=flat-square&logo=github&logoColor=white" alt="Public%20repos" />
+  <img src="https://img.shields.io/badge/Followers-0-36bcf7?style=flat-square&logo=github&logoColor=white" alt="Followers" />
+  <img src="https://img.shields.io/badge/On%20GitHub-5%2B%20years-6e7681?style=flat-square&logo=github&logoColor=white" alt="On%20GitHub" />
+<!--STATS:END-->
+</p>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api?username=akshyat02&show_icons=true&locale=en" alt="akshyat02" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=akshyat02&" alt="akshyat02" /></p>
+### 🛠️ Tech I work with
 
-<!---
-akshyat02/akshyat02 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,python,js,react,nodejs,express,mongodb,mysql,html,css,dart,flutter,aws,git,figma,postman&perline=9" alt="tech stack" />
+</p>
+
+---
+
+### 🔥 Trending in my repos
+<sub>Ranked by stars, forks and recent activity — refreshed automatically every few hours.</sub>
+
+<!--TOP_REPOS:START-->
+| Repo | What it is | Lang | ⭐ | 🍴 |
+|:--|:--|:--:|:--:|:--:|
+| [**calculator**](https://github.com/akshyat02/calculator) | " CALCULATOR - By Akshyat Patra " is a simple neumorphic calculator by @akshyat02 | `CSS` | 1 | 2 |
+| [**Euler_Solutions**](https://github.com/akshyat02/Euler_Solutions) | This repo contains the efficient solutions to the problems from https://projecteuler.net/… | `Python` | 2 | 0 |
+| [**profile-card**](https://github.com/akshyat02/profile-card) | A glassomorphic 3d tilting profile card with gyroscope features by @akshyat02 \| Akshyat… | `HTML` | 2 | 0 |
+| [**world-time**](https://github.com/akshyat02/world-time) | — | `Dart` | 1 | 0 |
+| [**whatsmytext**](https://github.com/akshyat02/whatsmytext) | whatsmytext is a web app that saves your text with easy steps. | `JavaScript` | 1 | 0 |
+| [**weather**](https://github.com/akshyat02/weather) | A minimal weather web application using api by @akshyat02 \| Akshyat | `CSS` | 1 | 0 |
+<!--TOP_REPOS:END-->
+
+### 🚧 Recently worked on
+
+<!--RECENT_REPOS:START-->
+- [**ZivvoBackend**](https://github.com/akshyat02/ZivvoBackend) — This is a Java Springboot based Inventory POS system. · `Java` <sub>· pushed 10 months ago</sub>
+- [**aws-file-system**](https://github.com/akshyat02/aws-file-system) — A simple file upload and search application that uses the boto3 library to inte… · `Python` <sub>· pushed 3 years ago</sub>
+- [**whatsapp-chat-analyzer**](https://github.com/akshyat02/whatsapp-chat-analyzer) — A web app platform that analyzes WhatsApp chats to extract insights such as sen… · `Python` <sub>· pushed 3 years ago</sub>
+- [**vite-portfolio**](https://github.com/akshyat02/vite-portfolio) — Hello! My name is Akshyat Patra. · `JavaScript` <sub>· pushed 3 years ago</sub>
+- [**Euler_Solutions**](https://github.com/akshyat02/Euler_Solutions) — This repo contains the efficient solutions to the problems from https://project… · `Python` <sub>· pushed 4 years ago</sub>
+<!--RECENT_REPOS:END-->
+
+<table>
+<tr>
+<td valign="top" width="50%">
+
+### ⚡ Latest activity
+
+<!--ACTIVITY:START-->
+_Quiet lately — something is brewing._ ☕
+<!--ACTIVITY:END-->
+
+</td>
+<td valign="top" width="50%">
+
+### 🧬 Languages across my code
+
+<!--LANGS:START-->
+```text
+JavaScript  ██████████░░░░░░░░░░░░░░░   41.9%
+Java        █████░░░░░░░░░░░░░░░░░░░░   21.5%
+CSS         ███░░░░░░░░░░░░░░░░░░░░░░   10.2%
+HTML        ██░░░░░░░░░░░░░░░░░░░░░░░    9.7%
+Python      ██░░░░░░░░░░░░░░░░░░░░░░░    7.2%
+Dart        █░░░░░░░░░░░░░░░░░░░░░░░░    5.6%
+Ruby        █░░░░░░░░░░░░░░░░░░░░░░░░    2.9%
+```
+<!--LANGS:END-->
+
+</td>
+</tr>
+</table>
+
+---
+
+### 📈 Contribution pulse
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=akshyat02&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/akshyat02/akshyat02/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/akshyat02/akshyat02/output/github-contribution-grid-snake.svg" />
+    <img alt="contribution snake" src="https://raw.githubusercontent.com/akshyat02/akshyat02/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
+
+---
+
+<p align="center">
+  <a href="mailto:akshyatpatra@gmail.com"><img src="https://img.shields.io/badge/Say%20hi-akshyatpatra%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="email" /></a>
+  <a href="https://www.buymeacoffee.com/akshyat02"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=black" alt="buy me a coffee" /></a>
+</p>
+
+<p align="center"><sub><!--UPDATED:START-->🤖 Auto-updated 09 Dec 2026, 21:45 UTC<!--UPDATED:END--></sub></p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%" alt="footer" />
