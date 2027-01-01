@@ -23,7 +23,7 @@
   <img src="https://img.shields.io/badge/Forks-2-8957e5?style=flat-square&logo=git&logoColor=white" alt="Forks" />
   <img src="https://img.shields.io/badge/Public%20repos-17-2ea043?style=flat-square&logo=github&logoColor=white" alt="Public%20repos" />
   <img src="https://img.shields.io/badge/Followers-0-36bcf7?style=flat-square&logo=github&logoColor=white" alt="Followers" />
-  <img src="https://img.shields.io/badge/On%20GitHub-5%2B%20years-6e7681?style=flat-square&logo=github&logoColor=white" alt="On%20GitHub" />
+  <img src="https://img.shields.io/badge/On%20GitHub-6%2B%20years-6e7681?style=flat-square&logo=github&logoColor=white" alt="On%20GitHub" />
 <!--STATS:END-->
 </p>
 
@@ -115,6 +115,6 @@ Ruby        █░░░░░░░░░░░░░░░░░░░░░�
   <a href="https://www.buymeacoffee.com/akshyat02"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=black" alt="buy me a coffee" /></a>
 </p>
 
-<p align="center"><sub><!--UPDATED:START-->🤖 Auto-updated 30 Dec 2026, 23:24 UTC<!--UPDATED:END--></sub></p>
+<p align="center"><sub><!--UPDATED:START-->🤖 Auto-updated 01 Jan 2027, 05:57 UTC<!--UPDATED:END--></sub></p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%" alt="footer" />
